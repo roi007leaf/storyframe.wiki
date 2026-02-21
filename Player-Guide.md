@@ -61,23 +61,24 @@ The Player Sidebar automatically opens when:
 - GM presents a challenge
 - You have pending rolls or active challenges
 
-### Sidebar Sections
+### Sidebar Tabs
 
-**Pending Rolls**
-- Shows all skill checks the GM requested from you
+The Player Sidebar has two tabs:
+
+**Challenges Tab** (default)
+- Shows all active multi-option challenges
+- Each challenge can be **collapsed or expanded** individually by clicking its header
+- Multiple challenges can be active at once; each appears separately
+- Options may be locked if you lack required proficiency
+
+**Rolls Tab**
+- Shows all pending skill checks the GM requested from you
 - Click to roll immediately
 - Shows DC if not a secret roll
-- Disappears after you roll
-
-**Active Challenges**
-- Shows multi-option challenges
-- Each option displays available skills
-- Click skills to roll
-- Options may be locked if you lack proficiency
+- Request disappears after you complete the roll
 
 **No Pending Actions**
-- Displays when you have no pending items
-- Shows "Waiting for GM..." message
+- When no rolls or challenges are pending, shows a "Waiting for GM..." message
 
 ## Responding to Skill Checks
 

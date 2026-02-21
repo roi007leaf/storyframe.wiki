@@ -49,9 +49,9 @@ The Scene Editor has three main sections:
 
 **Left Column: Current Speakers**
 - Shows speakers in this scene
-- Drag to reorder (future feature)
-- Remove individual speakers
-- Drop zone for adding via drag & drop
+- **Drag speakers to reorder** them within the list
+- Remove individual speakers with the X button
+- Drop zone for adding via drag & drop from Actors sidebar
 
 **Middle Column: Current Session**
 - "Add current speakers" button

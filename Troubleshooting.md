@@ -122,6 +122,18 @@ Solutions to common issues with StoryFrame.
 3. Or keep as speaker with placeholder image
 4. Update saved scenes if affected
 
+### Speaker Name Not Visible to Players
+
+**Symptoms:** Speaker portrait shows but name is missing.
+
+**Expected Behavior:** Name visibility may have been toggled off deliberately.
+
+**Solutions:**
+1. In the GM Sidebar, hover the speaker portrait
+2. Look for the name visibility toggle (eye icon)
+3. Click it to restore name visibility
+4. This toggle is per-speaker and persists with the scene state
+
 ## Skill Check Issues
 
 ### Players Not Receiving Requests
@@ -391,9 +403,12 @@ If problems persist:
 | Sidebar not appearing | Open a journal first |
 | Players not seeing updates | Check socketlib enabled |
 | Speakers not syncing | Verify network connection |
+| Speaker name missing for players | Check name visibility toggle (eye icon) on portrait |
 | Roll requests not arriving | Check player is selected and online |
 | Images not loading | Verify file path and permissions |
 | Speaker Wheel not working | Hold keybind, don't tap |
+| Wheel shows scenes instead of speakers | Expected — select a scene to see its speakers |
 | Challenge not presenting | Add participants first |
+| Skill buttons in wrong order | Drag buttons to reorder; drag category headers to reorder categories |
 | Performance issues | Reduce number of speakers |
 | Any weird behavior | Refresh page (F5) |

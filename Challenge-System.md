@@ -22,7 +22,7 @@ The Challenge System allows GMs to create multi-option skill challenges where pl
 A **Challenge** consists of:
 - **Name**: Description of the situation (e.g., "Infiltrate the Castle")
 - **Image** (optional): Visual representing the challenge
-- **Options**: 2-4 different approaches players can take
+- **Options**: Multiple approaches players can take (2-4 is recommended)
 - **Skills per Option**: One or more skills that can be used for each approach
 
 ### Example Challenge
@@ -223,9 +223,10 @@ If challenge is saved to library:
 
 When GM presents challenge:
 - Player Sidebar opens/updates
-- Challenge name appears
-- All options displayed
+- Challenge name appears at top of the Challenges tab
+- All options displayed below
 - Each option shows available skills
+- Players can **collapse or expand** each challenge by clicking its name — useful when multiple challenges are active
 
 ### Option Display
 

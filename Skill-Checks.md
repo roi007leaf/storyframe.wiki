@@ -136,6 +136,15 @@ Skills organized by type:
 
 Click category headers to see all skills in that category.
 
+### Custom Skill Ordering
+
+Reorder skill buttons to match your preferred workflow:
+
+- **Drag a skill button** within its category to reorder it
+- **Drag a category header** to reorder entire categories
+- Changes save automatically per world and persist across sessions
+- All GMs in the world share the same order
+
 ## Batch Operations
 
 ### Multiple Skills, Same DC
@@ -163,6 +172,25 @@ Checkbox at top of PC list:
 - Click to select/deselect all
 - Useful for group checks
 - Shows "X of Y selected" count
+
+## Allow Only One
+
+### What it Does
+
+The **Allow Only One** toggle limits a roll batch so that only the first player to complete a roll has it count. All other players' rolls for the same request are discarded.
+
+### When to Use
+
+- Competitive checks where only the fastest or first matters
+- "Whoever reacts first" narrative situations
+- Racing scenarios
+
+### Enabling
+
+1. Toggle the "Allow Only One" button in the PCs tab
+2. Set DC and select participants normally
+3. Send the skill check request
+4. Only the first roll received is registered
 
 ## Secret Rolls
 
@@ -197,7 +225,7 @@ Checkbox at top of PC list:
 
 GM sees results in:
 - Chat (if system displays there)
-- Pending Rolls tab updates after roll
+- Pending rolls in PCs tab update after roll
 - Can narrate accordingly
 
 ## Journal Text Parsing
@@ -216,14 +244,16 @@ Write checks in journals using formats like:
 3. Press "**Request Rolls from Selection**" keybind
 4. StoryFrame finds all checks in selection
 5. Dialog shows found checks
-6. Select participants
-7. Send all requests
+6. **Optionally remove individual checks** by clicking the X next to each one
+7. Select participants
+8. Send all requests
 
 **Advantages:**
 - Prepare checks in advance
 - Request multiple checks instantly
 - No manual DC entry
 - Secret rolls preserved from markup
+- Trim unwanted checks before sending
 
 ### Supported Formats
 

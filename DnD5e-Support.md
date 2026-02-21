@@ -120,19 +120,18 @@ D&D 5e uses proficiency bonus system:
 
 ### StoryFrame Usage
 
-Currently: Basic validation
 - Checks if character has skill proficiency
 - Warns GM if player missing skill
-- Future: Proficiency requirements in challenges
+- Proficiency requirements for challenge options are **not enforced** for D&D 5e (they are available for PF2e only)
 
 ## Challenge System
 
 ### Creating Challenges
 
-Challenges work standard way:
+Challenges work the standard way:
 - Add options with skill choices
 - Set DCs per skill
-- Proficiency requirements minimal (system support limited)
+- Note: Per-option proficiency requirements are a PF2e-only feature; D&D 5e challenges let all players attempt all options
 
 ### Example Challenge
 
