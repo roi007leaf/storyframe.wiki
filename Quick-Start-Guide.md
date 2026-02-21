@@ -14,17 +14,21 @@ Alternatively, you can use the keybind (default: none, configure in FoundryVTT k
 
 ### Step 2: Add NPCs/Speakers
 
-There are three ways to add speakers:
+There are four ways to add speakers:
 
 **Method 1: Drag & Drop from Actors**
 - Drag an actor from the Actors sidebar onto the StoryFrame GM Sidebar
 - The actor's portrait will appear in the NPC section
 
-**Method 2: From Journal Images**
-- If your open journal has actor links or images, they'll appear in the "Journal Actors" section
-- Click on any actor to add them as a speaker
+**Method 2: From Journal Actors**
+- If your open journal has actor links, they'll appear in the "Journal Actors" section
+- Click on any actor name to add them as a speaker
 
-**Method 3: Add by Image Path**
+**Method 3: From Journal Images**
+- If your open journal has embedded images, they'll appear in the "Journal Images" section
+- Click an image to add it as a speaker (you'll be prompted for a name)
+
+**Method 4: Add Manually**
 - Click the "**Add NPC**" button (+ icon)
 - Enter a name for the speaker
 - Optionally provide an image path or URL
