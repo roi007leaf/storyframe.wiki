@@ -93,6 +93,21 @@ See [Speaker Wheel](Speaker-Wheel) for details.
 
 ## Managing Speakers
 
+### Hiding a Speaker's Name
+
+You can show a speaker's portrait to players without revealing their name:
+
+- Hover over a speaker portrait in the GM Sidebar
+- Click the **name visibility toggle** button (eye icon)
+- The portrait remains visible; the name is hidden from players
+- A visual indicator shows the name is currently hidden
+- Click again to restore the name
+
+**Use cases:**
+- Mystery characters whose identity is a secret
+- Unnamed monsters or creatures
+- Dramatic reveals ("The cloaked figure is...")
+
 ### Removing Individual Speakers
 
 - Hover over speaker portrait
@@ -108,11 +123,10 @@ See [Speaker Wheel](Speaker-Wheel) for details.
 
 ### Reordering Speakers
 
-Currently speakers appear in order added. Reordering is a planned feature for future versions.
-
-**Workaround:**
-- Remove and re-add in desired order
-- Or use Scene Editor to set up order in advance
+Speakers appear in the order they were added. To control order, use the **Scene Editor**:
+- Build your speaker list in the Scene Editor with the desired order
+- Load the scene to set speakers in that order
+- Or remove and re-add speakers in the desired sequence
 
 ## Speaker Persistence
 

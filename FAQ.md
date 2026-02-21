@@ -115,9 +115,13 @@ Speakers are stored in scene flags, so:
 
 ### What is the Speaker Wheel?
 
-A radial quick-selection menu. Hold a keybind and move mouse to rapidly switch active speakers.
+A radial quick-selection menu. Hold a keybind and move mouse to rapidly switch active speakers. If you have saved speaker scenes, the wheel shows a scene list first — select a scene to drill into its speakers. You can also edit a speaker's name directly from the wheel.
 
 Perfect for fast-paced dialogue. See [Speaker Wheel](Speaker-Wheel).
+
+### Can I hide a speaker's name from players?
+
+Yes. Hover over a speaker portrait in the GM Sidebar and click the eye/name toggle button. The speaker's portrait will still be shown to players, but their name will be hidden. Click again to restore the name.
 
 ## Skill Checks
 
@@ -138,6 +142,16 @@ Secret rolls let players roll normally but only the GM sees if they succeeded. P
 - Stealth (enemy detection)
 
 Enable via "Secret" checkbox before requesting.
+
+### What is "Allow Only One"?
+
+The "Allow Only One" toggle makes it so only the first player to complete a roll for a given request has that roll count. Subsequent rolls from others in the same batch are ignored. Useful for competitive checks or when you only want the fastest response.
+
+Enable via the lock/toggle button next to the DC field before requesting.
+
+### Can I reorder skill buttons?
+
+Yes! Drag skill buttons within a category to reorder them. You can also drag category headers to reorder entire categories. The order saves automatically per world and persists across sessions.
 
 ### Can I request multiple checks at once?
 
@@ -382,7 +396,7 @@ Check module.json in the StoryFrame module folder, or:
 2. Find StoryFrame
 3. Version shown in description
 
-Current version: **1.6.1**
+Current version: **1.8.3**
 
 ### How do I update StoryFrame?
 

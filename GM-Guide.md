@@ -28,12 +28,11 @@ StoryFrame provides GMs with comprehensive tools for managing narrative flow and
 
 ### Sidebar Layout
 
-The GM Sidebar contains four main tabs:
+The GM Sidebar contains three main tabs:
 
 1. **NPCs Tab** - Manage speaker portraits and active speaker
-2. **PCs Tab** - Manage participants and request skill checks
-3. **Rolls Tab** - Monitor pending roll requests
-4. **Challenges Tab** - View and manage active challenges
+2. **PCs Tab** - Manage participants, request skill checks, and monitor pending rolls
+3. **Challenges Tab** - View and manage active challenges
 
 ### Docking & Positioning
 
@@ -78,6 +77,15 @@ Hold the **Speaker Wheel keybind** (configure in FoundryVTT settings):
 - Move mouse toward speaker portrait
 - Release key to select
 - Perfect for rapid speaker switching during dialogue
+
+### Hiding Speaker Names
+
+Toggle whether a speaker's name is visible to players:
+- Hover over a speaker portrait in the GM Sidebar
+- Click the name visibility toggle button (eye icon)
+- The portrait remains visible to players, but the name is hidden
+- Click again to restore the name
+- Useful for mystery reveals or unnamed characters
 
 ### Removing Speakers
 
@@ -145,11 +153,25 @@ Participants are player characters you want to include in skill checks and chall
 - Players roll normally but only GM sees results
 - Useful for Perception, Insight, Stealth checks
 
+### Allow Only One
+
+- Toggle the "Allow Only One" button before requesting
+- Only the **first** player to complete the roll has it count
+- Subsequent rolls from the same batch are ignored
+- Useful for competitive checks or when only the fastest response matters
+
 ### Quick Skill Buttons
 
 - Pre-configured buttons for common skills
 - Configure via gear icon in skills section
 - System-specific defaults (Perception, Stealth, etc.)
+
+### Custom Skill Ordering
+
+- **Drag skill buttons** within a category to reorder them
+- **Drag category headers** to reorder entire categories
+- Order is saved per world and persists across sessions
+- Revert to defaults by dragging back to original positions
 
 ### Batch Skill Checks
 
@@ -249,7 +271,7 @@ From saved scenes list:
 
 ### Pending Rolls Monitoring
 
-View pending rolls in Rolls tab:
+View pending rolls in the **PCs tab** (bottom of the participant list):
 - See all outstanding requests
 - Who needs to roll
 - What they're rolling

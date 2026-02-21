@@ -41,12 +41,15 @@ StoryFrame is a FoundryVTT module designed to streamline narrative gameplay and 
 
 ### For Game Masters
 - **GM Sidebar** - Comprehensive control panel for managing speakers, PCs, and skill checks
-- **Speaker Wheel** - Quick radial menu for selecting speakers (keybind)
+- **Speaker Wheel** - Quick radial menu for selecting speakers or loading scenes (keybind)
 - **Scene Editor** - Save and load speaker configurations for recurring scenes
 - **DC Presets** - Save frequently-used DC values for quick access
 - **Challenge Builder** - Create complex multi-option challenges with various skill requirements
 - **Journal Check Parser** - Select text in journals and automatically request rolls
 - **Batch Operations** - Request multiple skill checks at once
+- **Custom Skill Ordering** - Drag and drop to reorder skill buttons and categories
+- **Speaker Name Control** - Toggle name visibility for individual speakers
+- **Allow Only One** - First-roll-wins mode for competitive roll requests
 
 ### For Players
 - **Player Viewer** - Clean interface showing current speakers and their portraits
@@ -66,7 +69,7 @@ New to StoryFrame? Start with the [Quick Start Guide](Quick-Start-Guide) to get 
 
 ## 📝 Version
 
-Current version: **1.6.1**
+Current version: **1.8.3**
 
 ## 🔗 Links
 

@@ -46,7 +46,7 @@ StoryFrame streamlines skill check coordination by:
 
 ### Monitoring Requests
 
-View pending rolls in the "Rolls" tab:
+View pending rolls in the **PCs tab** (below the participant list):
 - Which players haven't rolled yet
 - What they're rolling
 - DC values

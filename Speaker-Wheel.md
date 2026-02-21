@@ -8,17 +8,23 @@ The Speaker Wheel is a radial menu for rapid speaker selection during dialogue a
 
 ## What is the Speaker Wheel?
 
-A **radial menu** that appears around your cursor showing:
-- All current speaker portraits
-- Arranged in a circle
-- Appears while holding keybind
-- Select by moving mouse
+A **radial menu** that appears around your cursor for rapid speaker selection. It operates in two modes depending on whether you have saved speaker scenes:
+
+**With saved speaker scenes (two-level navigation):**
+1. First level shows your saved speaker scenes arranged in a circle
+2. Move mouse to a scene and release to drill into it
+3. Second level shows that scene's speakers
+4. A **Back** option lets you return to the scene list
+
+**Without saved scenes (direct speaker selection):**
+- Shows all current speakers directly
+- Single level — move mouse to speaker and release
 
 **Perfect For:**
 - Fast-paced dialogue
 - Multiple NPC conversations
 - Dramatic reveals
-- Combat narration with multiple speakers
+- Loading a scene's speakers mid-session without opening the GM Sidebar
 
 ## Setup
 
@@ -74,6 +80,16 @@ The wheel shows current speakers from GM Sidebar:
 - Hold and release without movement
 - Deselects active speaker
 - Useful for "narrator voice" moments
+
+**Edit Speaker Name from Wheel:**
+- While the wheel is open, you can edit a speaker's name directly
+- This lets you rename NPCs on the fly without opening the GM Sidebar
+
+**Scene Loading via Wheel:**
+- If saved scenes exist, the wheel shows scenes first
+- Select a scene to see its speakers
+- Selecting a speaker from that scene loads it as the active speaker
+- Use the **Back** option to return to the scene list without selecting
 
 ## Visual Design
 
@@ -185,11 +201,6 @@ If wheel doesn't suit your style:
 - Click portraits in GM Sidebar
 - More deliberate
 - Easier for some users
-
-**Keyboard Numbers:**
-- Feature in development
-- Assign numbers to speakers
-- Press number key to select
 
 ## Related Features
 
